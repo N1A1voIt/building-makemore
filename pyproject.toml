@@ -1,0 +1,20 @@
+[project]
+name = "building-makemore"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "RANDRIANARISOA Ny Avohasina Mampandry", email = "120253454+N1A1voIt@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "pip>=26.3.1",
+]
+
+[project.scripts]
+building-makemore = "building_makemore:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
